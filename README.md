@@ -65,6 +65,7 @@ Skills work across multiple agent environments: **Claude Code**, **Cursor**, **C
 | [Landing Page Copy Improver](skills/landing-page-copy-improver/SKILL.md) | writing | Rewrites landing page copy to be more compelling and conversion-optimized |
 | [Article Repurposer](skills/article-repurposer/SKILL.md) | writing | Turns a long-form article into a tweet thread, LinkedIn post, TL;DR, and key quotes |
 | [Social Post Thread Writer](skills/social-post-thread-writer/SKILL.md) | writing | Converts any content into an engaging Twitter/X or LinkedIn thread |
+| [X Twitter Source Packet Builder](skills/x-twitter-source-packet-builder/SKILL.md) | research | Converts reviewed X/Twitter evidence into compact source packets for downstream research and writing |
 | [PR Description Writer](skills/pr-description-writer/SKILL.md) | productivity | Writes clear, thorough pull request descriptions from a diff or list of changes |
 | [Release Notes Generator](skills/release-notes-generator/SKILL.md) | productivity | Generates user-friendly release notes from a git log or list of PRs |
 | [README Writer](skills/readme-writer/SKILL.md) | productivity | Generates a professional, comprehensive README.md for any project |
