@@ -806,5 +806,19 @@
       "vitest"
     ],
     "author": "simplyutils"
+  },
+  {
+    "slug": "x-twitter-source-packet-builder",
+    "name": "X Twitter Source Packet Builder",
+    "description": "Converts reviewed X/Twitter evidence into compact source packets for research and writing workflows.",
+    "category": "research",
+    "tags": [
+      "twitter",
+      "social-media",
+      "research",
+      "provenance",
+      "content"
+    ],
+    "author": "kriptoburak"
   }
 ]
